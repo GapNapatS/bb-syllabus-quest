@@ -215,6 +215,7 @@
       ? `Saved for student ID ${d.sid}. Dr. Napat will announce the winners in class.`
       : `We couldn't save your ID (${d.sid}) automatically. Screenshot your code below and show it to Dr. Napat in class.`;
     $("code").textContent = d.code;
+    $("fallback").hidden = d.saved;
     show("done");
   }
 
