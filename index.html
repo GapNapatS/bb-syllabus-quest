@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Syllabus Quest · Brain and Behavior 2027</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+
+  <section id="intro" class="screen">
+    <p class="kicker">3807270 Brain and Behavior · Semester 2/2026</p>
+    <h1>Syllabus Quest</h1>
+    <p>You opened the syllabus before class. Great job!</p>
+    <p>Answer <strong>8 quick questions</strong>. Every answer is in the syllabus, so keep it open beside you. Get them all right, enter your student ID, and you're on Dr. Napat's prize list. Winners are announced in class.</p>
+    <button id="start" class="primary">Start</button>
+  </section>
+
+  <section id="quiz" class="screen" hidden>
+    <div class="progress"><div id="bar"></div></div>
+    <p class="kicker" id="qnum"></p>
+    <h2 id="qtext"></h2>
+    <form id="qform" autocomplete="off">
+      <input id="answer" type="text" inputmode="text" aria-label="Your answer">
+      <button type="submit" class="primary">Check</button>
+    </form>
+    <p id="feedback" role="status" aria-live="polite"></p>
+  </section>
+
+  <section id="idscreen" class="screen" hidden>
+    <h2>All 8 correct 🎉</h2>
+    <p>Type your 10-digit student ID to go on the prize list.</p>
+    <form id="idform" autocomplete="off">
+      <input id="sid" type="text" inputmode="numeric" maxlength="10" placeholder="e.g. 6912345678" aria-label="Student ID">
+      <button type="submit" class="primary">Save my ID</button>
+    </form>
+    <p id="idfeedback" role="status" aria-live="polite"></p>
+    <p class="small">Your ID goes only to Dr. Napat, for the prize. It is not graded.</p>
+  </section>
+
+  <section id="done" class="screen" hidden>
+    <h2>You're on the list ✅</h2>
+    <p id="donemsg"></p>
+    <p>Your finish code:</p>
+    <p id="code" class="code"></p>
+    <p class="small">Take a screenshot of this screen. If anything went wrong with saving, show it to Dr. Napat in class.</p>
+    <p class="small"><a href="#" id="again">Entered the wrong ID? Enter it again</a></p>
+  </section>
+
+</main>
+<script src="config.js"></script>
+<script src="quest.js"></script>
+</body>
+</html>
